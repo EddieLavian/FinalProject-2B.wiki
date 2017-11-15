@@ -4,48 +4,30 @@
 <a href="https://github.com/EddieLavian">
 <img src="https://avatars3.githubusercontent.com/u/26080528?v=3&s=460" alt="Eddie Lavian" width="100" height="100">
 
-## Team Diversity
-Our team includes five students, four of whom come from Jerusalem and one from the North. Each student comes from a different neighborhood in Jerusalem, some of us childhood friends, and some of us were acquainted during our academic studies. We have a combination of religious and non-religious people, the age range is 25-28, each team member specializes in another programming language.
+## About Us
+Both of us in the 27 years old, students of B.Sc Software Engineering, in Azrieli College of Engineering, Jerusalem. We born and live in Jerusalem in Ramot neighborhood.
+When we were kids, we loved playing soccer and we were always on the playground. We dreamed of being professional footballers, but eventually we became engineers. As a result, we decided to develop this application so that anyone who loves football like us and has not been able to realize the dream of being a professional player will feel a bit like one of them. 
+Hope you like the app.
 
-## Team Values
+## Diversity and Skils
+We both like to program and create new things.
+We are expert in client-side applications and learning on a server side during the project.
+The entire work will be done together and each will contribute from its experience and knowledge in all fields.
 
-Our group is divided into two sides:
-
-1. Nir and Roy mainly specialize in server side programming: C++,C,Java,SQL
-2. Netanel, Tal and Eddie mainly specialize in client side programming HTML5, CSS, JavaScript
-3. All of us know to use the next operations systems Linux,Windows.
-4. Quality Development - Developing appropriate app, that will work, be easy to use and have perfect design.
-5. Responsibility - Every member of the group needs to feel responsible for the success of the project. Any task would be finished until the deadline, as part of scheduling.
-6. Listening and Support- Every member of the group needs to listen to each other, to be tolerant and to keep on open minded. Every member of the group will support and help the other members to reach the project's goal.
-
-## Our Client
-
-[Bishvil](http://bishvil.org/he/) -Social Organization
-
-Main Audience:
-Lone Sheirut Leumi Girls In Israel
-
-
-
-## Team Communication
-We discuss development at our [gitter channel](https://gitter.im/jce-il/Bishvil-Crew)
-
-Please post suggestions and bug report as issues. 
+Our main tasks:
+1. Create a unique and fast application. 
+2. To make application with user experience and that a lot of people will connect the app.
+3. Create new and effective algorithms for maximum performance.
+4. Learn about Android application development and architecture.
 
 <br/>
 <br/>
 
 ## Team Communication
-<br/>
-Nir Cohen - nircohen911@gmail.com
 <br/>
 Eddie Lavian‎‏‏ - eddielavian1@gmail.com
-<br/>
-Netanel Morali - NETANELM54@gmail.com
-<br/>
-Roy Shani- Roysha1@gmail.com
 <br/>
 Tal Yehoshua - Talyeh3@gmail.com
 <br/>
 <br/>
->Copyright (c) 2017 Roy Shani, Nir Cohen, Tal Yehushoua, Netanel Morli, Eddie Lavian
+>Copyright (c) 2018 Tal Yehushoua, Eddie Lavian
