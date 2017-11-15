@@ -24,10 +24,8 @@ Our main tasks:
 <br/>
 
 ## Team Communication
-<br/>
 Eddie Lavian‎‏‏ - eddielavian1@gmail.com
 <br/>
 Tal Yehoshua - Talyeh3@gmail.com
-<br/>
 <br/>
 >Copyright (c) 2018 Tal Yehushoua, Eddie Lavian
