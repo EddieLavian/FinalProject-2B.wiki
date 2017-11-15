@@ -1,5 +1,5 @@
 * [[Home]]
-* [[Team]]
+* [[About Us]]
 * Planning
     * [[Planing Inception]]
     * [[Specification Software requirements]]
