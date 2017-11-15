@@ -23,7 +23,7 @@ Our main tasks:
 <br/>
 <br/>
 
-## Team Communication
+## Communication
 Eddie Lavian‎‏‏ - eddielavian1@gmail.com
 <br/>
 Tal Yehoshua - Talyeh3@gmail.com
