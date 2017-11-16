@@ -14,13 +14,6 @@ this release contains:
 * Risks that can occur during the project lifecycle
 * Market survey
 
-## Prototype 
-You can use the user guide that we wrote and be impressed by the app
-
-* [User Manual](https://github.com/Nir-Cohen/Bishvil/wiki/User-Manual)
-* [Developer Manual](https://github.com/Nir-Cohen/Bishvil/wiki/Developer-Manual)
-* [prototype](https://test-f29de.firebaseapp.com/login)
-
 ***
 
 ## Iterations and Dates
@@ -28,15 +21,15 @@ You can use the user guide that we wrote and be impressed by the app
 We defined important issues and milestones to be finish till deadline that we set up.
 We marked the different issues with labels.
 
-[Issues](https://github.com/Nir-Cohen/Bishvil/issues)
+[Issues](https://github.com/EddieLavian/FinalProject-2B/issues)
 
-[Milestones](https://github.com/Nir-Cohen/Bishvil/milestones)
+[Milestones](https://github.com/EddieLavian/FinalProject-2B/milestones)
 ***
 
 ## Iteration Goals
 
-This ZFR document describes which missions we done already and which missions we to do in the future with the priority of each issue.
-It's help us to understand what is the bugs in our project,in which state we are and about what we need to focus on in order to be able finish our job.
+This ZFR document describes which missions we done already and which missions we need to do in the future with the priority of each issue.
+It's help us to understand what is the bugs in our project, in which state we are and about what we need to focus on in order to be able finish our job.
 
 The document include list of user stories that sorted by the requirements.
 We divided our missions to sprints sections.
