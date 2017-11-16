@@ -1,8 +1,11 @@
 Iteration 1 MVP
 
-In this (Minimum Viable Product) iteration we will develop our main infrastructure of the software, it will act as PoC (Proof of Concept) for our products probability and a milestone to the products life cycle where the products will be considered as "functional"
+In this iteration we will open the main infrastructure of the application, we will start the establishment of firebase. We'll start with the main screens including design and functionality.
 
 Iteration goals:
+
+* Open firebase
+*
 
 Complete identification mechanism working with Microsoft Server 2012
 Complete Microsoft SQL 2012 mechanism to load any table, and write to any table
@@ -22,7 +25,14 @@ Next Iteration
 
 Iteration 2 alpha
 
-# Iteration 1 - Tools For Developer And Users
+
+
+
+
+
+
+# Iteration 1 MVP - Minimum Viable Product
+
 ## Iteration Goals
 In this Iteration, we focused on writing content to the manager and the user in order to facilitate the use of the product and to enable the continued development and proper maintenance of the product we developed, while there is a guide to how to use the rest of the users who want to use the code.
 In addition, we have improved the rest of the documents we have in order to improve our usage experience. We have also launched the application's chat system
