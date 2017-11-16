@@ -13,8 +13,4 @@ In this iteration we will complete the state of our basic product so that we can
 Eddie : Lead developer 
 Tal : Lead developer
 
-
-
-
-
-# [Next Iteration 3 - BETA]()
+# [Next Iteration 3 - BETA](https://github.com/EddieLavian/FinalProject-2B/wiki/Iteration-3-BETA)
