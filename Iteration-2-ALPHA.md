@@ -1,0 +1,2 @@
+### Iteration 2 - ALPHA
+In this iteration we will complete the state of our basic product so that we can get an indication of the status of the project and whether we meet the timetables. As we develop, we will check the integrity of the code and ensure that the application does not collapse by stability testing with Android's internal support.
