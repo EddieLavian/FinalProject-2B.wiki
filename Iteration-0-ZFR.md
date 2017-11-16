@@ -37,22 +37,4 @@ We divided our missions to sprints sections.
 
 [Main Task Managment](https://github.com/EddieLavian/FinalProject-2B/projects/1) Our Work-space to see all the tasks with them status like tasks that are ready.
 
-# Next Iteration 1 - MVP
-
-
-# Meeting Summaries
-
-[Shared document: ](https://docs.google.com/document/d/11m6pbU3j5iXqceUTMOGpa3r-tGvpbReFax_ePz2_hKY/edit)
-In this document, the organization wrote and update the expectations that he wont us to be done.
-[Meeting 2 Summary: ](https://drive.google.com/open?id=0Bz3B_qTopobVUGFaU1huLThRY1U)
-In this document, the organization wrote the last meting summary.
-
-# [Next Iter1-MVP Planning](https://github.com/Nir-Cohen/Bishvil/wiki/Iteration-1)
-In the next iteration we will Finish the app screens and add the Functionality of:
-* Update team page
-* Developer manual
-* rewrite user manual
-* Update inception page
-* Update README
-* Update SRS
-* Update ZFR
+# [Next Iteration 1- MVP Planning]()
