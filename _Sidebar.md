@@ -1,5 +1,6 @@
 * [[Home]]
 * [[About Us]]
+* [[Diary]]
 * Planning
     * [[Planing Inception]]
     * [[Specification Software requirements]]
