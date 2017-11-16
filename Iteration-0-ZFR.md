@@ -5,20 +5,14 @@ In this document, we plan how our app will look and which screens and functions 
 We are doing the research required to finalize and publish our zero feature release iteration.
 this release contains:
 
-Use-cases, UML screens as planning procedure to the project
-Acedamic article regarding the technologies we are going to use in this project lifecycle
-Possible risks that may appear during the project lifecycle
-The end-of-development product features
-our client's requirements
-Project's proposal
-Market survey
-
-
+* Project's proposal
 * Screens planning
 * Set Iterations and Dates
 * Set goals
 * Set expectations
-
+* Use-cases and UML screens
+* Risks that can occur during the project lifecycle
+* Market survey
 
 ## Prototype 
 You can use the user guide that we wrote and be impressed by the app
