@@ -1,6 +1,6 @@
 * [[Home]]
 * [[About Us]]
-* [[Diary]]
+* [[Teamup Calendar](https://teamup.com/ksr245rqo4i7dqs464)]
 * Planning
     * [[Planing Inception]]
     * [[Specification Software requirements]]
