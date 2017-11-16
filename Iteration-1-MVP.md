@@ -16,4 +16,4 @@ Tal : Lead Developer for client side of the app.
 
 Eddie : Lead Developer for server of firebase.
 
-# [Next Iteration 2 - ALPHA]()
+# [Next Iteration 2 - ALPHA](https://github.com/EddieLavian/FinalProject-2B/wiki/Iteration-2-ALPHA)
