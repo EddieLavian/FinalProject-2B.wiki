@@ -11,6 +11,7 @@ In this iteration we will complete the state of our basic product so that we can
 # Roles
 
 Eddie : Lead developer 
+
 Tal : Lead developer
 
 # [Next Iteration 3 - BETA](https://github.com/EddieLavian/FinalProject-2B/wiki/Iteration-3-BETA)
