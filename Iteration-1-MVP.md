@@ -1,29 +1,23 @@
-Iteration 1 MVP
+# Iteration 1 MVP - Minimum Viable Product
 
 In this iteration we will open the main infrastructure of the application, we will start the establishment of firebase. We'll start with the main screens including design and functionality.
 
-Iteration goals:
+## Iteration Goals
 
 * Open firebase
-*
+* Open login page
+* Open the main activities
+* Design and organize buttons.
+* Implement functions.
 
-Complete identification mechanism working with Microsoft Server 2012
-Complete Microsoft SQL 2012 mechanism to load any table, and write to any table
-Complete SQLite support for our application to store any data from the server as local cache
-SQLite support for "recent logins" in the device, remembering username and passwords securely for easy future logins, while maintaining a sense of support
-Basic GUI to operate and show the above mentioned operations
-Technologies acquired:
-
-Networks programming
-local SQL
-inputs
 Roles:
 
-Zeev : Lead Developer for network mechanism
-Meitar : Lead Developer for local SQL mechanism
+Tal : Lead Developer for client side of the app.
+Eddie : Lead Developer for server of firebase.
+
 Next Iteration
 
-Iteration 2 alpha
+Iteration 2 ALPHA
 
 
 
@@ -32,6 +26,8 @@ Iteration 2 alpha
 
 
 # Iteration 1 MVP - Minimum Viable Product
+
+In this iteration we will open the main infrastructure of the application, we will start the establishment of firebase. We'll start with the main screens including design and functionality.
 
 ## Iteration Goals
 In this Iteration, we focused on writing content to the manager and the user in order to facilitate the use of the product and to enable the continued development and proper maintenance of the product we developed, while there is a guide to how to use the rest of the users who want to use the code.
