@@ -12,7 +12,8 @@
     * [[User Manual]]
 
 * Iterations
-    * [[Iteration0 ZFR]]
-    * [[Iteration 1]]
-    * [[Iteration 2]]
-    * [[Iteration 3]]
+    * [[Iteration 0 ZFR]]
+    * [[Iteration 1 MVP]]
+    * [[Iteration 2 ALPHA]]
+    * [[Iteration 3 BETA]]
+    * [[Iteration 4 FINAL]]
