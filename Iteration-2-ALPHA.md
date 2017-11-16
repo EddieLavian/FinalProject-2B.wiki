@@ -8,7 +8,7 @@ In this iteration we will complete the state of our basic product so that we can
 * Let users start using the product and get reviews by them 
 * able to publish an alpha release
 
-#Roles
+# Roles
 
 Eddie : Lead developer 
 Tal : Lead developer
