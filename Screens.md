@@ -1,5 +1,5 @@
-**## Login**
-<img src="https://github.com/EddieLavian/FinalProject-2B/blob/master/sign_in.png" width="700" height="800">
+## **Login**
+<img src="https://github.com/EddieLavian/FinalProject-2B/blob/master/sign_in.png" width="500" height="400">
 
 **## Main Activity**
 <img src="https://github.com/EddieLavian/FinalProject-2B/blob/master/main.png" width="700" height="800">
