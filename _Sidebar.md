@@ -11,7 +11,7 @@
     * [[UML]]
     * [[Use Cases]]
     * [[Relation Table]]
-    * [[App Screens]]
+    * [[Screens]]
 
 
 * Iterations
