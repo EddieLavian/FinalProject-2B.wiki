@@ -7,10 +7,6 @@
     * [[Project Proposal]]
     * [[Flow Chart]]
     * [[Screen Diagram]]
-    * [[Sequence Diagram]]
-    * [[UML]]
-    * [[Use Cases]]
-    * [[Relation Table]]
     * [[Screens]]
 
 
