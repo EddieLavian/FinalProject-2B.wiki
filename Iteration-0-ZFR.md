@@ -5,7 +5,7 @@ In this document, we plan how our app will look and which screens and functions 
 We are doing the research required to finalize and publish our zero feature release iteration.
 this release contains:
 
-* Project's proposal
+* Project's proposal - Our Project proposal Updated constantly And you can get an impression of it [here](https://github.com/EddieLavian/FinalProject-2B/issues)
 * Screens planning
 * Set Iterations and Dates
 * Set goals
