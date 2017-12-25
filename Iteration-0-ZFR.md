@@ -6,7 +6,8 @@ We are doing the research required to finalize and publish our zero feature rele
 this release contains:
 
 * Project's proposal - Our Project proposal Updated constantly And you can get an impression of it [here](https://github.com/EddieLavian/FinalProject-2B/blob/master/%D7%98%D7%95%D7%A4%D7%A1%20%D7%94%D7%A6%D7%A2%D7%94%20-%20%D7%90%D7%93%D7%99%20%D7%9C%D7%95%D7%99%D7%90%D7%9F%2C%20%D7%98%D7%9C%20%D7%99%D7%94%D7%95%D7%A9%D7%A2%20-%20%D7%90%D7%A4%D7%9C%D7%99%D7%A7%D7%A6%D7%99%D7%AA%20%D7%9B%D7%93%D7%95%D7%A8%D7%92%D7%9C%20%D7%9C%D7%97%D7%95%D7%91%D7%91%D7%A0%D7%99%D7%9D.pdf)
-* Screens planning
+* Screens planning - You can see our screens planing on the [Issues](https://github.com/EddieLavian/FinalProject-2B/issues).
+It is only the initial planning of the screens and they are expected to be more designed and functional.
 * Set Iterations and Dates
 * Set goals
 * Set expectations
