@@ -14,10 +14,9 @@ In addition, each group that is opened is also stored in the database and has a 
 Also all statistics, posts, games created and more are saved in this database.
 
 With the tools that Firebase gives us, we can track users and find out what app is most appealing, how many crashes, and how many users have visited the app over the last month.
-<a href="https://github.com/TalYehoshua">
-<img src="https://avatars0.githubusercontent.com/u/26079767?v=3&s=460" alt="Tal Yehushoua" width="100" height="100">
-Tal Yehoshua
-</a>
+
+<img src="https://github.com/EddieLavian/FinalProject-2B/blob/master/Firebase3.PNG" width="750" height="550">
+
 
 * Open login page
 * Open the main activities
