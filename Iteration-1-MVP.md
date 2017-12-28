@@ -18,7 +18,7 @@ With the tools that Firebase gives us, we can track users and find out what app 
 <img src="https://github.com/EddieLavian/FinalProject-2B/blob/master/Firebase3.PNG" width="750" height="550">
 
 
-* Open login page
+* Open Registration page
 * Open the main activities
 * Design and organize buttons.
 * Implement functions.
