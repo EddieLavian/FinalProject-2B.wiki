@@ -10,7 +10,7 @@ this release contains:
 * Set Iterations and Dates - We have a neat diary with the dates that we developed and the dates we will work on the app.
 We've planned everything according to schedules and you can see all of our [Milestones](https://github.com/EddieLavian/FinalProject-2B/milestones).
 * Set goals - Our main goal is to make a functional prototype that will include: registration, main screen, group and game creation, general app design and infrastructure for future features.
-* Set expectations - Our main expectation is to בreate a useful app with many users who will be active in the app and will enjoy it and what it contributes to.
+* Set expectations - Our main expectation is to create a useful app with many users who will be active in the app and will enjoy it and what it contributes to.
 * Use-cases and UML screens
 * Risks that can occur during the project lifecycle - We listed the risks in a proposal form, you can find it on the first item
 * Market survey - In the proposal form too.
