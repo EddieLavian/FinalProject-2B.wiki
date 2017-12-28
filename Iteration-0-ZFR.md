@@ -7,8 +7,8 @@ this release contains:
 
 * Project's proposal - Our Project proposal Updated constantly And you can get an impression of it [here](https://github.com/EddieLavian/FinalProject-2B/blob/master/%D7%98%D7%95%D7%A4%D7%A1%20%D7%94%D7%A6%D7%A2%D7%94%20-%20%D7%90%D7%93%D7%99%20%D7%9C%D7%95%D7%99%D7%90%D7%9F%2C%20%D7%98%D7%9C%20%D7%99%D7%94%D7%95%D7%A9%D7%A2%20-%20%D7%90%D7%A4%D7%9C%D7%99%D7%A7%D7%A6%D7%99%D7%AA%20%D7%9B%D7%93%D7%95%D7%A8%D7%92%D7%9C%20%D7%9C%D7%97%D7%95%D7%91%D7%91%D7%A0%D7%99%D7%9D.pdf).
 * Screens planning - You can see our screens planing on the [Screens Diagram](https://github.com/EddieLavian/FinalProject-2B/wiki/Screen-Diagram). It is only the initial planning of the screens and they are expected to be more designed and functional.
-* Set Iterations and Dates - We have a neat diary with the dates we worked and the dates we work on.
-We've planned everything according to schedules and we can see all of our [Milestones](https://github.com/EddieLavian/FinalProject-2B/milestones).
+* Set Iterations and Dates - We have a neat diary with the dates that we developed and the dates we will work on the app.
+We've planned everything according to schedules and you can see all of our [Milestones](https://github.com/EddieLavian/FinalProject-2B/milestones).
 * Set goals - Our main goal is to make a functional prototype that will include: registration, main screen, group and game creation, general app design and infrastructure for future features.
 * Set expectations - Our main expectation is to בreate a useful app with many users who will be active in the app and will enjoy it and what it contributes to.
 * Use-cases and UML screens
