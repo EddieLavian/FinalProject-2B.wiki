@@ -7,7 +7,7 @@ In this iteration we will open the main infrastructure of the application, we wi
 * Open firebase - We opened Firebase that contains the entire database.
 Each user who registered to the app is saved in to the database and has a unique identifier.
 
-<img src="https://github.com/EddieLavian/FinalProject-2B/blob/master/Firebase3.PNG" width="500" height="300">
+<img src="https://github.com/EddieLavian/FinalProject-2B/blob/master/Firebase3.PNG" width="750" height="450">
 
 
 In addition, each group that is opened is also stored in the database and has a unique identification.
