@@ -9,3 +9,9 @@
 
 ## **Registration**
 <img src="https://github.com/EddieLavian/FinalProject-2B/blob/master/Registeration.png" width="300" height="450">
+
+## **Team Statistics**
+<img src="https://github.com/EddieLavian/FinalProject-2B/blob/master/Registeration.png" width="300" height="450">
+
+## **Team Activity**
+<img src="https://github.com/EddieLavian/FinalProject-2B/blob/master/Registeration.png" width="300" height="450">
