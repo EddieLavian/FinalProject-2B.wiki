@@ -1,6 +1,6 @@
 Welcome to our wiki!
 
-![github project settings](https://github.com/EddieLavian/FinalProject-2B/blob/master/Logo8.PNG)
+![github project settings](https://github.com/EddieLavian/FinalProject-2B/blob/master/logo.PNG)
 
 2B - friendly soccer application that makes everyone feel part of the game.
 
