@@ -9,7 +9,7 @@ In this iteration we will complete the state of our basic product so that we can
 * Prepare a video explaining about the application and the purpose of the project
 * Submit a detailed form on the project and explain about our way of solving the problems in the project
 
-You can find our alpha form here.
+You can find our alpha form [here](https://github.com/EddieLavian/FinalProject-2B/blob/master/alpha%20version.pdf).
 In addition, the code is constantly updated in Gitahab and changes can be tracked.
 
 # Roles
