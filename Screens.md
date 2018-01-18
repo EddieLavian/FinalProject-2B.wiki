@@ -15,3 +15,9 @@
 
 ## **Team Activity**
 <img src="https://github.com/EddieLavian/FinalProject-2B/blob/master/team_activity.png" width="300" height="450">
+
+## **General Chat Activity**
+<img src="https://github.com/EddieLavian/FinalProject-2B/blob/master/general_chat.png" width="300" height="450">
+
+## **Post From The Feed Activity**
+<img src="https://github.com/EddieLavian/FinalProject-2B/blob/master/feed.png" width="300" height="450">
