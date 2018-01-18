@@ -5,7 +5,9 @@ In this iteration we will complete the state of our basic product so that we can
 
 * Have a usable application with most of the features available
 * Make tests and to check for bugs in the app
-* able to publish an alpha release
+* Able to publish an alpha release
+* Prepare a video explaining about the application and the purpose of the project
+* Submit a detailed form on the project and explain about our way of solving the problems in the project
 
 # Roles
 
