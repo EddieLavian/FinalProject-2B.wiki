@@ -9,7 +9,7 @@ In this iteration we will complete the state of our basic product so that we can
 * Prepare a video explaining about the application and the purpose of the project
 * Submit a detailed form on the project and explain about our way of solving the problems in the project
 
-You can find our alpha form [here](https://github.com/EddieLavian/FinalProject-2B/blob/master/new%20alpha.pdf).
+You can find our alpha form [here](https://github.com/EddieLavian/FinalProject-2B/blob/master/%D7%92%D7%A8%D7%A1%D7%AA%20%D7%90%D7%9C%D7%A4%D7%90%20-%20%D7%90%D7%93%D7%99%20%D7%9C%D7%95%D7%99%D7%90%D7%9F%2C%20%D7%98%D7%9C%20%D7%99%D7%94%D7%95%D7%A9%D7%A2%20-%20%D7%90%D7%A4%D7%9C%D7%99%D7%A7%D7%A6%D7%99%D7%AA%20%D7%9B%D7%93%D7%95%D7%A8%D7%92%D7%9C%20%D7%9C%D7%97%D7%91%D7%A8%D7%99%D7%9D.pdf).
 
 In addition, the code is constantly updated in Gitahab and changes can be tracked.
 If you want to join the application all you need to do is clone to this project or download a zip code or you can find our source code over [here](https://github.com/EddieLavian/FinalProject-2B/tree/master/app/src).
