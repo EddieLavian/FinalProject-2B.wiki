@@ -30,6 +30,6 @@ You can see all the Activities in [Screens](https://github.com/EddieLavian/Final
 
 Tal : Lead Developer for client side of the app.
 
-Eddie : Lead Developer for server of firebase.
+Eddie : Lead Developer for client side and database management.
 
 # [Next Iteration 2 - ALPHA](https://github.com/EddieLavian/FinalProject-2B/wiki/Iteration-2-ALPHA)
